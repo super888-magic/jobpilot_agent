@@ -1,0 +1,21 @@
+﻿id,name,target_role,city,skills,project,pdf
+1,陈一鸣,AI应用工程师,北京,Python FastAPI RAG Agent PostgreSQL,企业知识库问答系统,resumes/resume_01_ai_application_engineer.pdf
+2,李若彤,大模型应用开发工程师,深圳,Python LangChain LLM Docker Redis,招聘 JD 智能分析平台,resumes/resume_02_llm_application_engineer.pdf
+3,王思远,后端开发工程师,广州,Python FastAPI SQL PostgreSQL Docker,校园项目管理系统,resumes/resume_03_backend_engineer.pdf
+4,赵佳宁,数据分析工程师,南京,Python Pandas SQL Tableau LLM,销售预测分析看板,resumes/resume_04_data_analyst.pdf
+5,周子航,AI产品工程师,成都,React TypeScript Python Prompt Agent,AI 工作流编排工具,resumes/resume_05_ai_product_engineer.pdf
+6,林可欣,AI应用工程师,武汉,Python FastAPI RAG Agent PostgreSQL,企业知识库问答系统,resumes/resume_06_ai_application_engineer.pdf
+7,吴浩然,大模型应用开发工程师,远程,Python LangChain LLM Docker Redis,招聘 JD 智能分析平台,resumes/resume_07_llm_application_engineer.pdf
+8,郑雨桐,后端开发工程师,上海,Python FastAPI SQL PostgreSQL Docker,校园项目管理系统,resumes/resume_08_backend_engineer.pdf
+9,孙明轩,数据分析工程师,杭州,Python Pandas SQL Tableau LLM,销售预测分析看板,resumes/resume_09_data_analyst.pdf
+10,何嘉怡,AI产品工程师,北京,React TypeScript Python Prompt Agent,AI 工作流编排工具,resumes/resume_10_ai_product_engineer.pdf
+11,郭宇辰,AI应用工程师,深圳,Python FastAPI RAG Agent PostgreSQL,企业知识库问答系统,resumes/resume_11_ai_application_engineer.pdf
+12,马依琳,大模型应用开发工程师,广州,Python LangChain LLM Docker Redis,招聘 JD 智能分析平台,resumes/resume_12_llm_application_engineer.pdf
+13,高俊杰,后端开发工程师,南京,Python FastAPI SQL PostgreSQL Docker,校园项目管理系统,resumes/resume_13_backend_engineer.pdf
+14,梁诗涵,数据分析工程师,成都,Python Pandas SQL Tableau LLM,销售预测分析看板,resumes/resume_14_data_analyst.pdf
+15,罗天宇,AI产品工程师,武汉,React TypeScript Python Prompt Agent,AI 工作流编排工具,resumes/resume_15_ai_product_engineer.pdf
+16,宋雨泽,AI应用工程师,远程,Python FastAPI RAG Agent PostgreSQL,企业知识库问答系统,resumes/resume_16_ai_application_engineer.pdf
+17,唐芷晴,大模型应用开发工程师,上海,Python LangChain LLM Docker Redis,招聘 JD 智能分析平台,resumes/resume_17_llm_application_engineer.pdf
+18,许晨曦,后端开发工程师,杭州,Python FastAPI SQL PostgreSQL Docker,校园项目管理系统,resumes/resume_18_backend_engineer.pdf
+19,韩奕凡,数据分析工程师,北京,Python Pandas SQL Tableau LLM,销售预测分析看板,resumes/resume_19_data_analyst.pdf
+20,邓欣然,AI产品工程师,深圳,React TypeScript Python Prompt Agent,AI 工作流编排工具,resumes/resume_20_ai_product_engineer.pdf

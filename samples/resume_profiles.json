@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "陈一鸣",
+    "target_role": "AI应用工程师",
+    "city": "北京",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "RAG",
+      "Agent",
+      "PostgreSQL"
+    ],
+    "project": "企业知识库问答系统",
+    "pdf": "resumes/resume_01_ai_application_engineer.pdf"
+  },
+  {
+    "id": 2,
+    "name": "李若彤",
+    "target_role": "大模型应用开发工程师",
+    "city": "深圳",
+    "skills": [
+      "Python",
+      "LangChain",
+      "LLM",
+      "Docker",
+      "Redis"
+    ],
+    "project": "招聘 JD 智能分析平台",
+    "pdf": "resumes/resume_02_llm_application_engineer.pdf"
+  },
+  {
+    "id": 3,
+    "name": "王思远",
+    "target_role": "后端开发工程师",
+    "city": "广州",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "project": "校园项目管理系统",
+    "pdf": "resumes/resume_03_backend_engineer.pdf"
+  },
+  {
+    "id": 4,
+    "name": "赵佳宁",
+    "target_role": "数据分析工程师",
+    "city": "南京",
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Tableau",
+      "LLM"
+    ],
+    "project": "销售预测分析看板",
+    "pdf": "resumes/resume_04_data_analyst.pdf"
+  },
+  {
+    "id": 5,
+    "name": "周子航",
+    "target_role": "AI产品工程师",
+    "city": "成都",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "Prompt",
+      "Agent"
+    ],
+    "project": "AI 工作流编排工具",
+    "pdf": "resumes/resume_05_ai_product_engineer.pdf"
+  },
+  {
+    "id": 6,
+    "name": "林可欣",
+    "target_role": "AI应用工程师",
+    "city": "武汉",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "RAG",
+      "Agent",
+      "PostgreSQL"
+    ],
+    "project": "企业知识库问答系统",
+    "pdf": "resumes/resume_06_ai_application_engineer.pdf"
+  },
+  {
+    "id": 7,
+    "name": "吴浩然",
+    "target_role": "大模型应用开发工程师",
+    "city": "远程",
+    "skills": [
+      "Python",
+      "LangChain",
+      "LLM",
+      "Docker",
+      "Redis"
+    ],
+    "project": "招聘 JD 智能分析平台",
+    "pdf": "resumes/resume_07_llm_application_engineer.pdf"
+  },
+  {
+    "id": 8,
+    "name": "郑雨桐",
+    "target_role": "后端开发工程师",
+    "city": "上海",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "project": "校园项目管理系统",
+    "pdf": "resumes/resume_08_backend_engineer.pdf"
+  },
+  {
+    "id": 9,
+    "name": "孙明轩",
+    "target_role": "数据分析工程师",
+    "city": "杭州",
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Tableau",
+      "LLM"
+    ],
+    "project": "销售预测分析看板",
+    "pdf": "resumes/resume_09_data_analyst.pdf"
+  },
+  {
+    "id": 10,
+    "name": "何嘉怡",
+    "target_role": "AI产品工程师",
+    "city": "北京",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "Prompt",
+      "Agent"
+    ],
+    "project": "AI 工作流编排工具",
+    "pdf": "resumes/resume_10_ai_product_engineer.pdf"
+  },
+  {
+    "id": 11,
+    "name": "郭宇辰",
+    "target_role": "AI应用工程师",
+    "city": "深圳",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "RAG",
+      "Agent",
+      "PostgreSQL"
+    ],
+    "project": "企业知识库问答系统",
+    "pdf": "resumes/resume_11_ai_application_engineer.pdf"
+  },
+  {
+    "id": 12,
+    "name": "马依琳",
+    "target_role": "大模型应用开发工程师",
+    "city": "广州",
+    "skills": [
+      "Python",
+      "LangChain",
+      "LLM",
+      "Docker",
+      "Redis"
+    ],
+    "project": "招聘 JD 智能分析平台",
+    "pdf": "resumes/resume_12_llm_application_engineer.pdf"
+  },
+  {
+    "id": 13,
+    "name": "高俊杰",
+    "target_role": "后端开发工程师",
+    "city": "南京",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "project": "校园项目管理系统",
+    "pdf": "resumes/resume_13_backend_engineer.pdf"
+  },
+  {
+    "id": 14,
+    "name": "梁诗涵",
+    "target_role": "数据分析工程师",
+    "city": "成都",
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Tableau",
+      "LLM"
+    ],
+    "project": "销售预测分析看板",
+    "pdf": "resumes/resume_14_data_analyst.pdf"
+  },
+  {
+    "id": 15,
+    "name": "罗天宇",
+    "target_role": "AI产品工程师",
+    "city": "武汉",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "Prompt",
+      "Agent"
+    ],
+    "project": "AI 工作流编排工具",
+    "pdf": "resumes/resume_15_ai_product_engineer.pdf"
+  },
+  {
+    "id": 16,
+    "name": "宋雨泽",
+    "target_role": "AI应用工程师",
+    "city": "远程",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "RAG",
+      "Agent",
+      "PostgreSQL"
+    ],
+    "project": "企业知识库问答系统",
+    "pdf": "resumes/resume_16_ai_application_engineer.pdf"
+  },
+  {
+    "id": 17,
+    "name": "唐芷晴",
+    "target_role": "大模型应用开发工程师",
+    "city": "上海",
+    "skills": [
+      "Python",
+      "LangChain",
+      "LLM",
+      "Docker",
+      "Redis"
+    ],
+    "project": "招聘 JD 智能分析平台",
+    "pdf": "resumes/resume_17_llm_application_engineer.pdf"
+  },
+  {
+    "id": 18,
+    "name": "许晨曦",
+    "target_role": "后端开发工程师",
+    "city": "杭州",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "project": "校园项目管理系统",
+    "pdf": "resumes/resume_18_backend_engineer.pdf"
+  },
+  {
+    "id": 19,
+    "name": "韩奕凡",
+    "target_role": "数据分析工程师",
+    "city": "北京",
+    "skills": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Tableau",
+      "LLM"
+    ],
+    "project": "销售预测分析看板",
+    "pdf": "resumes/resume_19_data_analyst.pdf"
+  },
+  {
+    "id": 20,
+    "name": "邓欣然",
+    "target_role": "AI产品工程师",
+    "city": "深圳",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Python",
+      "Prompt",
+      "Agent"
+    ],
+    "project": "AI 工作流编排工具",
+    "pdf": "resumes/resume_20_ai_product_engineer.pdf"
+  }
+]

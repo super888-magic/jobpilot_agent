@@ -1,0 +1,8 @@
+DATABASE_URL=sqlite:///./jobpilot.db
+SECRET_KEY=change-this-server-secret
+ACCESS_TOKEN_EXPIRE_MINUTES=1440
+ZAI_API_KEY=PASTE_SERVER_ZHIPU_KEY_HERE
+ZAI_MODEL=glm-4-flash
+ZAI_BASE_URL=https://open.bigmodel.cn/api/paas/v4/
+UPLOAD_DIR=uploads
+CORS_ORIGINS=http://120.26.106.139,http://120.26.106.139:8000,http://120.26.106.139:5173

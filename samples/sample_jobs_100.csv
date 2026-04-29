@@ -1,0 +1,101 @@
+﻿company,title,city,salary,tech_stack,source,url,deadline,jd
+云栖智能001,AI应用工程师,北京,13k-22k,Python FastAPI LLM RAG Agent PostgreSQL,拉勾,https://example.com/jobs/001,2026-06-11,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+星河科技002,大模型应用开发工程师,广州,14k-24k,Python LangChain Redis Docker,猎聘,https://example.com/jobs/002,2026-05-12,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+启明数据003,Agent工程师,成都,15k-26k,Python React Agent Workflow,官网,https://example.com/jobs/003,2026-06-13,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+远景算法004,后端开发工程师,远程,16k-28k,Python FastAPI PostgreSQL Docker,内推池,https://example.com/jobs/004,2026-05-14,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+灵犀云005,数据分析工程师,杭州,17k-30k,Python SQL Pandas BI,Boss直聘,https://example.com/jobs/005,2026-06-15,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+青木智能006,AI平台工程师,深圳,18k-26k,Python Docker Kubernetes PostgreSQL,拉勾,https://example.com/jobs/006,2026-05-16,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+北辰AI007,前端开发工程师,南京,19k-28k,React TypeScript Ant Design,猎聘,https://example.com/jobs/007,2026-06-17,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+海川科技008,算法工程师,武汉,20k-30k,Python PyTorch NLP LLM,官网,https://example.com/jobs/008,2026-05-18,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+数翼平台009,AI应用工程师,上海,21k-32k,Python FastAPI LLM RAG Agent PostgreSQL,内推池,https://example.com/jobs/009,2026-06-19,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+未来工场010,大模型应用开发工程师,北京,12k-24k,Python LangChain Redis Docker,Boss直聘,https://example.com/jobs/010,2026-05-20,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+智链互联011,Agent工程师,广州,13k-26k,Python React Agent Workflow,拉勾,https://example.com/jobs/011,2026-06-21,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+蓝鲸云服012,后端开发工程师,成都,14k-22k,Python FastAPI PostgreSQL Docker,猎聘,https://example.com/jobs/012,2026-05-22,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+光合数据013,数据分析工程师,远程,15k-24k,Python SQL Pandas BI,官网,https://example.com/jobs/013,2026-06-23,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+映山科技014,AI平台工程师,杭州,16k-26k,Python Docker Kubernetes PostgreSQL,内推池,https://example.com/jobs/014,2026-05-24,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+凌云智算015,前端开发工程师,深圳,17k-28k,React TypeScript Ant Design,Boss直聘,https://example.com/jobs/015,2026-06-25,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+微澜智能016,算法工程师,南京,18k-30k,Python PyTorch NLP LLM,拉勾,https://example.com/jobs/016,2026-05-26,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+新火科技017,AI应用工程师,武汉,19k-32k,Python FastAPI LLM RAG Agent PostgreSQL,猎聘,https://example.com/jobs/017,2026-06-27,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+墨斗科技018,大模型应用开发工程师,上海,20k-28k,Python LangChain Redis Docker,官网,https://example.com/jobs/018,2026-05-10,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+天枢软件019,Agent工程师,北京,21k-30k,Python React Agent Workflow,内推池,https://example.com/jobs/019,2026-06-11,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+知行云020,后端开发工程师,广州,12k-22k,Python FastAPI PostgreSQL Docker,Boss直聘,https://example.com/jobs/020,2026-05-12,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+云栖智能021,数据分析工程师,成都,13k-24k,Python SQL Pandas BI,拉勾,https://example.com/jobs/021,2026-06-13,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+星河科技022,AI平台工程师,远程,14k-26k,Python Docker Kubernetes PostgreSQL,猎聘,https://example.com/jobs/022,2026-05-14,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+启明数据023,前端开发工程师,杭州,15k-28k,React TypeScript Ant Design,官网,https://example.com/jobs/023,2026-06-15,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+远景算法024,算法工程师,深圳,16k-24k,Python PyTorch NLP LLM,内推池,https://example.com/jobs/024,2026-05-16,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+灵犀云025,AI应用工程师,南京,17k-26k,Python FastAPI LLM RAG Agent PostgreSQL,Boss直聘,https://example.com/jobs/025,2026-06-17,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+青木智能026,大模型应用开发工程师,武汉,18k-28k,Python LangChain Redis Docker,拉勾,https://example.com/jobs/026,2026-05-18,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+北辰AI027,Agent工程师,上海,19k-30k,Python React Agent Workflow,猎聘,https://example.com/jobs/027,2026-06-19,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+海川科技028,后端开发工程师,北京,20k-32k,Python FastAPI PostgreSQL Docker,官网,https://example.com/jobs/028,2026-05-20,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+数翼平台029,数据分析工程师,广州,21k-34k,Python SQL Pandas BI,内推池,https://example.com/jobs/029,2026-06-21,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+未来工场030,AI平台工程师,成都,12k-20k,Python Docker Kubernetes PostgreSQL,Boss直聘,https://example.com/jobs/030,2026-05-22,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+智链互联031,前端开发工程师,远程,13k-22k,React TypeScript Ant Design,拉勾,https://example.com/jobs/031,2026-06-23,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+蓝鲸云服032,算法工程师,杭州,14k-24k,Python PyTorch NLP LLM,猎聘,https://example.com/jobs/032,2026-05-24,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+光合数据033,AI应用工程师,深圳,15k-26k,Python FastAPI LLM RAG Agent PostgreSQL,官网,https://example.com/jobs/033,2026-06-25,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+映山科技034,大模型应用开发工程师,南京,16k-28k,Python LangChain Redis Docker,内推池,https://example.com/jobs/034,2026-05-26,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+凌云智算035,Agent工程师,武汉,17k-30k,Python React Agent Workflow,Boss直聘,https://example.com/jobs/035,2026-06-27,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+微澜智能036,后端开发工程师,上海,18k-26k,Python FastAPI PostgreSQL Docker,拉勾,https://example.com/jobs/036,2026-05-10,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+新火科技037,数据分析工程师,北京,19k-28k,Python SQL Pandas BI,猎聘,https://example.com/jobs/037,2026-06-11,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+墨斗科技038,AI平台工程师,广州,20k-30k,Python Docker Kubernetes PostgreSQL,官网,https://example.com/jobs/038,2026-05-12,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+天枢软件039,前端开发工程师,成都,21k-32k,React TypeScript Ant Design,内推池,https://example.com/jobs/039,2026-06-13,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+知行云040,算法工程师,远程,12k-24k,Python PyTorch NLP LLM,Boss直聘,https://example.com/jobs/040,2026-05-14,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+云栖智能041,AI应用工程师,杭州,13k-26k,Python FastAPI LLM RAG Agent PostgreSQL,拉勾,https://example.com/jobs/041,2026-06-15,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+星河科技042,大模型应用开发工程师,深圳,14k-22k,Python LangChain Redis Docker,猎聘,https://example.com/jobs/042,2026-05-16,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+启明数据043,Agent工程师,南京,15k-24k,Python React Agent Workflow,官网,https://example.com/jobs/043,2026-06-17,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+远景算法044,后端开发工程师,武汉,16k-26k,Python FastAPI PostgreSQL Docker,内推池,https://example.com/jobs/044,2026-05-18,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+灵犀云045,数据分析工程师,上海,17k-28k,Python SQL Pandas BI,Boss直聘,https://example.com/jobs/045,2026-06-19,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+青木智能046,AI平台工程师,北京,18k-30k,Python Docker Kubernetes PostgreSQL,拉勾,https://example.com/jobs/046,2026-05-20,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+北辰AI047,前端开发工程师,广州,19k-32k,React TypeScript Ant Design,猎聘,https://example.com/jobs/047,2026-06-21,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+海川科技048,算法工程师,成都,20k-28k,Python PyTorch NLP LLM,官网,https://example.com/jobs/048,2026-05-22,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+数翼平台049,AI应用工程师,远程,21k-30k,Python FastAPI LLM RAG Agent PostgreSQL,内推池,https://example.com/jobs/049,2026-06-23,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+未来工场050,大模型应用开发工程师,杭州,12k-22k,Python LangChain Redis Docker,Boss直聘,https://example.com/jobs/050,2026-05-24,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+智链互联051,Agent工程师,深圳,13k-24k,Python React Agent Workflow,拉勾,https://example.com/jobs/051,2026-06-25,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+蓝鲸云服052,后端开发工程师,南京,14k-26k,Python FastAPI PostgreSQL Docker,猎聘,https://example.com/jobs/052,2026-05-26,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+光合数据053,数据分析工程师,武汉,15k-28k,Python SQL Pandas BI,官网,https://example.com/jobs/053,2026-06-27,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+映山科技054,AI平台工程师,上海,16k-24k,Python Docker Kubernetes PostgreSQL,内推池,https://example.com/jobs/054,2026-05-10,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+凌云智算055,前端开发工程师,北京,17k-26k,React TypeScript Ant Design,Boss直聘,https://example.com/jobs/055,2026-06-11,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+微澜智能056,算法工程师,广州,18k-28k,Python PyTorch NLP LLM,拉勾,https://example.com/jobs/056,2026-05-12,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+新火科技057,AI应用工程师,成都,19k-30k,Python FastAPI LLM RAG Agent PostgreSQL,猎聘,https://example.com/jobs/057,2026-06-13,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+墨斗科技058,大模型应用开发工程师,远程,20k-32k,Python LangChain Redis Docker,官网,https://example.com/jobs/058,2026-05-14,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+天枢软件059,Agent工程师,杭州,21k-34k,Python React Agent Workflow,内推池,https://example.com/jobs/059,2026-06-15,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+知行云060,后端开发工程师,深圳,12k-20k,Python FastAPI PostgreSQL Docker,Boss直聘,https://example.com/jobs/060,2026-05-16,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+云栖智能061,数据分析工程师,南京,13k-22k,Python SQL Pandas BI,拉勾,https://example.com/jobs/061,2026-06-17,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+星河科技062,AI平台工程师,武汉,14k-24k,Python Docker Kubernetes PostgreSQL,猎聘,https://example.com/jobs/062,2026-05-18,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+启明数据063,前端开发工程师,上海,15k-26k,React TypeScript Ant Design,官网,https://example.com/jobs/063,2026-06-19,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+远景算法064,算法工程师,北京,16k-28k,Python PyTorch NLP LLM,内推池,https://example.com/jobs/064,2026-05-20,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+灵犀云065,AI应用工程师,广州,17k-30k,Python FastAPI LLM RAG Agent PostgreSQL,Boss直聘,https://example.com/jobs/065,2026-06-21,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+青木智能066,大模型应用开发工程师,成都,18k-26k,Python LangChain Redis Docker,拉勾,https://example.com/jobs/066,2026-05-22,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+北辰AI067,Agent工程师,远程,19k-28k,Python React Agent Workflow,猎聘,https://example.com/jobs/067,2026-06-23,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+海川科技068,后端开发工程师,杭州,20k-30k,Python FastAPI PostgreSQL Docker,官网,https://example.com/jobs/068,2026-05-24,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+数翼平台069,数据分析工程师,深圳,21k-32k,Python SQL Pandas BI,内推池,https://example.com/jobs/069,2026-06-25,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+未来工场070,AI平台工程师,南京,12k-24k,Python Docker Kubernetes PostgreSQL,Boss直聘,https://example.com/jobs/070,2026-05-26,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+智链互联071,前端开发工程师,武汉,13k-26k,React TypeScript Ant Design,拉勾,https://example.com/jobs/071,2026-06-27,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+蓝鲸云服072,算法工程师,上海,14k-22k,Python PyTorch NLP LLM,猎聘,https://example.com/jobs/072,2026-05-10,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+光合数据073,AI应用工程师,北京,15k-24k,Python FastAPI LLM RAG Agent PostgreSQL,官网,https://example.com/jobs/073,2026-06-11,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+映山科技074,大模型应用开发工程师,广州,16k-26k,Python LangChain Redis Docker,内推池,https://example.com/jobs/074,2026-05-12,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+凌云智算075,Agent工程师,成都,17k-28k,Python React Agent Workflow,Boss直聘,https://example.com/jobs/075,2026-06-13,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+微澜智能076,后端开发工程师,远程,18k-30k,Python FastAPI PostgreSQL Docker,拉勾,https://example.com/jobs/076,2026-05-14,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+新火科技077,数据分析工程师,杭州,19k-32k,Python SQL Pandas BI,猎聘,https://example.com/jobs/077,2026-06-15,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+墨斗科技078,AI平台工程师,深圳,20k-28k,Python Docker Kubernetes PostgreSQL,官网,https://example.com/jobs/078,2026-05-16,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+天枢软件079,前端开发工程师,南京,21k-30k,React TypeScript Ant Design,内推池,https://example.com/jobs/079,2026-06-17,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+知行云080,算法工程师,武汉,12k-22k,Python PyTorch NLP LLM,Boss直聘,https://example.com/jobs/080,2026-05-18,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+云栖智能081,AI应用工程师,上海,13k-24k,Python FastAPI LLM RAG Agent PostgreSQL,拉勾,https://example.com/jobs/081,2026-06-19,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+星河科技082,大模型应用开发工程师,北京,14k-26k,Python LangChain Redis Docker,猎聘,https://example.com/jobs/082,2026-05-20,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+启明数据083,Agent工程师,广州,15k-28k,Python React Agent Workflow,官网,https://example.com/jobs/083,2026-06-21,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+远景算法084,后端开发工程师,成都,16k-24k,Python FastAPI PostgreSQL Docker,内推池,https://example.com/jobs/084,2026-05-22,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+灵犀云085,数据分析工程师,远程,17k-26k,Python SQL Pandas BI,Boss直聘,https://example.com/jobs/085,2026-06-23,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+青木智能086,AI平台工程师,杭州,18k-28k,Python Docker Kubernetes PostgreSQL,拉勾,https://example.com/jobs/086,2026-05-24,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+北辰AI087,前端开发工程师,深圳,19k-30k,React TypeScript Ant Design,猎聘,https://example.com/jobs/087,2026-06-25,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+海川科技088,算法工程师,南京,20k-32k,Python PyTorch NLP LLM,官网,https://example.com/jobs/088,2026-05-26,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+数翼平台089,AI应用工程师,武汉,21k-34k,Python FastAPI LLM RAG Agent PostgreSQL,内推池,https://example.com/jobs/089,2026-06-27,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+未来工场090,大模型应用开发工程师,上海,12k-20k,Python LangChain Redis Docker,Boss直聘,https://example.com/jobs/090,2026-05-10,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+智链互联091,Agent工程师,北京,13k-22k,Python React Agent Workflow,拉勾,https://example.com/jobs/091,2026-06-11,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+蓝鲸云服092,后端开发工程师,广州,14k-24k,Python FastAPI PostgreSQL Docker,猎聘,https://example.com/jobs/092,2026-05-12,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+光合数据093,数据分析工程师,成都,15k-26k,Python SQL Pandas BI,官网,https://example.com/jobs/093,2026-06-13,负责数据清洗、指标体系、可视化看板和智能报告生成。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+映山科技094,AI平台工程师,远程,16k-28k,Python Docker Kubernetes PostgreSQL,内推池,https://example.com/jobs/094,2026-05-14,负责模型服务部署、任务队列、监控告警和成本控制。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+凌云智算095,前端开发工程师,杭州,17k-30k,React TypeScript Ant Design,Boss直聘,https://example.com/jobs/095,2026-06-15,负责工作台界面、数据表格、上传流程和用户体验优化。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+微澜智能096,算法工程师,深圳,18k-26k,Python PyTorch NLP LLM,拉勾,https://example.com/jobs/096,2026-05-16,负责文本匹配、排序模型、召回评测和算法实验。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+新火科技097,AI应用工程师,南京,19k-28k,Python FastAPI LLM RAG Agent PostgreSQL,猎聘,https://example.com/jobs/097,2026-06-17,负责大模型应用开发、RAG 检索增强、Agent 工具调用和后端 API 设计。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+墨斗科技098,大模型应用开发工程师,武汉,20k-30k,Python LangChain Redis Docker,官网,https://example.com/jobs/098,2026-05-18,建设企业知识库问答、提示词工程、结构化输出校验和模型效果评测。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+天枢软件099,Agent工程师,上海,21k-32k,Python React Agent Workflow,内推池,https://example.com/jobs/099,2026-06-19,负责自动化 Agent 工作流、任务拆解、工具调用和人机协同界面。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
+知行云100,后端开发工程师,北京,12k-24k,Python FastAPI PostgreSQL Docker,Boss直聘,https://example.com/jobs/100,2026-05-20,负责业务服务、数据库设计、接口性能优化和部署运维。要求具备工程落地意识，能独立完成需求拆解、接口联调、上线部署和复盘文档。
